@@ -11,12 +11,11 @@
 * query for tasks (completed and incomplete)
 
 ### create
-create task by user id (post '/<int:user_id>')
-create task by list id (post '/<int:list_id>')
+* create task by user id (post '/<int:user_id>')
+* create task by list id (post '/<int:list_id>')
 
 ### update
 * mark completed by id (put '/<int:id>')
-* add task to list by list/task id (get'/<int:user_id>/<int:list_id>') (also on update task)
 
 ### delete
 delete task by id (delete '/<int:id>')
@@ -32,7 +31,7 @@ delete task by id (delete '/<int:id>')
 * create list by user id (get'/<int:user_id>')
 
 ### update
-* add task to list by list/task id (get'/<int:user_id>/<int:list_id>') (also on update task)
+* add task to list by list/task id (get'/<int:user_id>/<int:list_id>')
 
 ### delete
-* all lists by user id (get'/<int:user_id>')
+* list by list id (get'/<int:user_id>')
