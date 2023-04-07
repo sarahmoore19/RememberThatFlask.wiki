@@ -35,7 +35,7 @@ delete task by id (delete '/<int:id>')
 * create task by list id (post 'tasks/<int:list_id>')
 
 ### update
-* add task to list by list/task id (put '/<int:list_id>/<int:task_id>')
+* add task to list by list/task id (put '/<int:list_id>/tasks/<int:task_id>')
 
 ### delete
 * delete list by list id (delete '/<int:id>')
