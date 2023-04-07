@@ -1,6 +1,6 @@
 ## Tasks 'api/tasks'
 ### get
-* all tasks by user id (get '/<int:user_id>')
+* all tasks by user id (get '/all/<int:user_id>')
 > list of dictionaries(instances.to_dict)
 (filter by completed and uncompleted on the frontend)
 
@@ -21,7 +21,7 @@ delete task by id (delete '/<int:id>')
 ## Lists 'api/lists'
 
 ### get
-* all lists by user id (get '/<int:user_id>') 
+* all lists by user id (get '/all/<int:user_id>') 
 > include number of tasks that are completed and number of tasks that are not completed 
 
 * all tasks by list id (get '/<int:list_id>/tasks')
