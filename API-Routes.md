@@ -8,6 +8,8 @@
 > list of dictionaries(instances.to_dict)
 (filter by completed and uncompleted on the frontend)
 
+* get single task by id (get '/<int:id>')
+
 * query for tasks (completed and incomplete)
 
 ### create
@@ -26,6 +28,8 @@ delete task by id (delete '/<int:id>')
 ### get
 * all lists by user id (get '/<int:user_id>') 
 > include number of tasks that are completed and number of tasks that are not completed 
+
+* get single list by id (get '/<int:id>')
 
 ### create
 * create list by user id (post '/<int:user_id>')
