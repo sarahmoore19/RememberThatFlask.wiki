@@ -1,10 +1,10 @@
 ## Tasks 'api/tasks'
 ### get
-* all tasks by user id (get'/<int:user_id>')
+* all tasks by user id (get '/<int:user_id>')
 > list of dictionaries(instances.to_dict)
 (filter by completed and uncompleted on the frontend)
 
-* all tasks by list id (get'/<int:list_id>')
+* all tasks by list id (get '/<int:list_id>')
 > list of dictionaries(instances.to_dict)
 (filter by completed and uncompleted on the frontend)
 
@@ -24,7 +24,7 @@ delete task by id (delete '/<int:id>')
 ## Lists 'api/lists'
 
 ### get
-* all lists by user id (get'/<int:user_id>') 
+* all lists by user id (get '/<int:user_id>') 
 > include number of tasks that are completed and number of tasks that are not completed 
 
 ### create
@@ -34,4 +34,4 @@ delete task by id (delete '/<int:id>')
 * add task to list by list/task id (put '/<int:user_id>/<int:list_id>')
 
 ### delete
-* delete list by list id (delete '/<int:list_id>')
+* delete list by list id (delete '/<int:id>')
