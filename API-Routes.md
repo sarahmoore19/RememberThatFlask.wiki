@@ -28,10 +28,10 @@ delete task by id (delete '/<int:id>')
 > include number of tasks that are completed and number of tasks that are not completed 
 
 ### create
-* create list by user id (get'/<int:user_id>')
+* create list by user id (post '/<int:user_id>')
 
 ### update
-* add task to list by list/task id (get'/<int:user_id>/<int:list_id>')
+* add task to list by list/task id (put '/<int:user_id>/<int:list_id>')
 
 ### delete
-* list by list id (get'/<int:user_id>')
+* list by list id (delete '/<int:user_id>')
