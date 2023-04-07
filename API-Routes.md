@@ -34,4 +34,4 @@ delete task by id (delete '/<int:id>')
 * add task to list by list/task id (put '/<int:user_id>/<int:list_id>')
 
 ### delete
-* list by list id (delete '/<int:user_id>')
+* delete list by list id (delete '/<int:user_id>')
